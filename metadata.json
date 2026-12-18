@@ -1,0 +1,6 @@
+{
+  "name": "RexQuest — Independent Game Development Studio",
+  "description": "Official home of RexQuest, an independent game development studio crafting original worlds, tactile gameplay systems, and transparent development journals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
